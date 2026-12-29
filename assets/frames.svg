@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 218">
+<defs>
+<linearGradient id="rim" x2="0" y2="1"><stop stop-color="#252525"/><stop offset=".27" stop-color="#050505"/><stop offset="1" stop-color="#171717"/></linearGradient>
+<g id="left">
+<path fill="url(#rim)" fill-rule="evenodd" d="M326 48C284 47 278 26 212 10Q114 -11 4 20Q-3 25 2 51C22 53 21 113 59 165C105 231 230 237 275 152C300 108 292 76 326 75ZM27 40C40 9 265 17 284 73C291 103 269 173 220 192C162 216 86 197 57 142C39 109 18 64 27 40Z"/>
+<path fill="#c48c4a" d="M7 31l12 -2 1 5 -12 2z"/>
+<path fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="2" d="M22 19Q120 -7 207 13"/>
+</g></defs><use href="#left"/><use href="#left" transform="translate(650) scale(-1 1)"/></svg>

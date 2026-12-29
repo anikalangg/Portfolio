@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anika Lang — Support, virtual assistance, sales & appointment setting</title>
+  <meta name="description" content="See how Anika Lang handles customer support, remote assistance, sales and appointment setting in English and Spanish. Explore her creative studio, Cahé Designs.">
+  <link rel="icon" href="assets/coffee-a.svg">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/cal-sans.woff2">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('choosing')</script>
+  <script defer src="portfolio.js"></script>
+  <script defer src="assets/sound.js"></script>
+  <script defer src="assets/language.js"></script>
+</head>
+<body>
+  <section id="welcome" aria-labelledby="salutation">
+    <div class="welcome-art" aria-hidden="true">
+      <img src="assets/coffee-a.svg" alt="">
+      <svg viewBox="0 0 158 82"><path d="M7 16l12 9M2 37l14-1M9 56l11-9M138 25l12-11M142 35l14 1M139 46l11 8"/></svg>
+    </div>
+    <h1 id="salutation">Hell<i class="spark-o">o</i>. <span lang="es">H<i class="swash">o</i>la.</span></h1>
+    <p>Choose a language <span aria-hidden="true">/</span> <span lang="es">Elige un idioma</span></p>
+    <div class="languages">
+      <button type="button" class="ink" data-lang="en">English <span aria-hidden="true">→</span></button>
+      <button type="button" class="ink" data-lang="es" lang="es">Español <span aria-hidden="true">→</span></button>
+    </div>
+    <div class="autograph">Anika Lang</div>
+  </section>
+  <a href="#content" class="skip">Skip to content</a>
+  <header>
+    <a href="#home" class="ink logo" aria-label="Anika Lang, back to top"><img src="assets/coffee-a.svg" alt=""></a>
+    <nav class="ink" aria-label="Main">
+      <a href="#support">Support</a>
+      <a href="#assistant">Assistant</a>
+      <a href="#sales">Sales</a>
+      <a href="#setting">Appointments</a>
+      <a href="#branding">Branding</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="ink email">
+      <a id="address" href="mailto:anikaalang@gmail.com">anikaalang@gmail.com</a>
+      <button class="blue copy" aria-label="Copy email">Copy</button>
+    </div>
+    <button class="ink menu" aria-expanded="false" aria-controls="mobile-links" aria-label="Menu"><span></span><span></span></button>
+    <div id="mobile-links" class="ink" hidden></div>
+  </header>
+  <a class="ink switch-language" lang="es" hreflang="es" href="?lang=es" aria-label="Cambiar a español">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 9h18M3 15h18"/></svg>
+    <span>Español</span>
+  </a>
+  <button class="ink sound" hidden aria-label="Site sound" aria-pressed="false" data-src="assets/sound-bank.js">
+    <span class="meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+    <span class="sound-label">Sound off</span>
+  </button>
+  <main id="content" tabindex="-1">
+    <section id="home">
+      <div class="pin">
+        <div class="words" aria-hidden="true"></div>
+        <div class="intro">
+          <h1>I help pe<i class="spark-o">o</i>ple,<br><span><i class="swash">s</i>e<i class="stripes">ll</i> <em>&amp;</em> create.</span></h1>
+          <p>Sales, customer support, virtual assistance &amp; design.</p>
+        </div>
+        <div class="second" aria-hidden="true">Step into<br><span>my workday.</span></div>
+        <div class="stage" role="group" aria-label="Interactive portrait">
+          <div class="portrait">
+            <img class="face" src="assets/portrait.webp" width="1086" height="1448" alt="Pencil portrait of Anika Lang" fetchpriority="high">
+            <canvas class="portrait-ink" aria-hidden="true"></canvas>
+            <button class="scarf" aria-label="Try to take off my scarf"><img src="assets/scarf.webp" alt=""></button>
+            <button class="shades" aria-label="Toggle glasses" aria-pressed="true"><img src="assets/frames.svg" alt=""></button>
+          </div>
+          <div class="signature">Hi, I’m Anika Lang.
+            <svg viewBox="0 0 120 44" aria-hidden="true"><path d="M4 3Q30 43 113 30M103 21L115 30L102 37"/></svg>
+          </div>
+          <div class="ink scarf-reply" role="status"></div>
+          <button class="ink talk" aria-live="polite">
+            <span>Is this a cold call?</span>
+            <img src="assets/hand.webp" alt="">
+            <small></small>
+          </button>
+        </div>
+        <a class="down" href="#support" aria-label="Scroll to customer support"><svg viewBox="0 0 24 34"><path d="M12 1v30M5 24l7 7 7-7"/></svg></a>
+      </div>
+    </section>
+    <section id="support" class="service">
+      <div class="description">
+        <h2>Customer<br> support.</h2>
+        <p>When a customer writes in, I check the order history and answer the question they actually asked. If I need more time, I tell them when they’ll hear from me.</p>
+        <div class="note">Open a sample email</div>
+      </div>
+      <div class="mailbox ink" aria-label="Sample support inbox" role="group">
+        <div class="mail-title"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></svg>Inbox <span>3 conversations</span></div>
+        <div class="threads">
+          <button aria-pressed="true"><b>Maya</b>Where’s my order?</button>
+          <button aria-pressed="false"><b>Leo</b>Charged twice?</button>
+          <button aria-pressed="false"><b>Sofía</b>Change my address</button>
+        </div>
+        <div class="letter-body" aria-live="polite">
+          <p>My tracking hasn’t changed since Tuesday. Is the package lost?</p>
+          <strong>↳ Anika’s reply</strong>
+          <p>Hi Maya,
+
+I’m sorry for the delay. I’ve asked the carrier to locate your package. I’ll update you by 4 pm today.
+
+Best,
+Anika</p>
+        </div>
+      </div>
+    </section>
+    <section id="assistant" class="service">
+      <div class="description">
+        <h2>Virtual<br> assistance.</h2>
+        <p>I sort the inbox, protect time on the calendar and keep a record of who owes what by when. At the end of the day, I send a short handoff.</p>
+        <div class="note">Check off a task to see my notes</div>
+      </div>
+      <div class="agenda ink">
+        <h3>Monday’s desk</h3>
+        <label><input type="checkbox"><time>9:00</time> Flag urgent messages</label>
+        <label><input type="checkbox"><time>10:30</time> Resolve a calendar clash</label>
+        <label><input type="checkbox"><time>2:00</time> Update the lead tracker</label>
+        <div class="handoff" aria-live="polite">Sample handoff · 3 tasks left</div>
+        <button class="reset-day" hidden>Start over</button>
+      </div>
+    </section>
+    <section id="sales" class="service">
+      <div class="description">
+        <h2>Closing sales.</h2>
+        <p>I start with the client’s website, reviews and competitors. On the call, I ask what they’ve tried and what they’d like to change. Then I listen for the question behind the hesitation.</p>
+        <div class="note">Pick an objection</div>
+        <div class="choices" aria-label="Choose a sales objection" role="group">
+          <button aria-pressed="true">Price</button><button aria-pressed="false">Timing</button><button aria-pressed="false">Trust</button>
+        </div>
+      </div>
+      <div class="exchange" aria-live="polite">
+        <img src="assets/phone.webp" alt="" loading="lazy">
+        <p class="buyer ink">“It’s more than I planned to spend.”</p>
+        <p class="answer">“I hear you. What were you expecting to get for the budget you had in mind?”</p>
+      </div>
+    </section>
+    <section class="reel" id="practice" aria-label="Sales walkthrough"
+      data-en-src="assets/call-en.mp3" data-es-src="assets/call-es.mp3">
+      <div class="film ink">
+        <div class="film-bar"><b>Inside a sales call</b><span>Practice session</span></div>
+        <div class="screen" aria-label="Practice call" role="group">
+          <img src="assets/phone.webp" loading="lazy" alt="">
+          <audio preload="metadata"></audio>
+          <p>“People love the demo, but few buy the product.”</p>
+        </div>
+        <div class="controls">
+          <button class="play">Play</button>
+          <input type="range" min="0" max="0" step="0.1" value="0" disabled aria-label="Practice session in seconds">
+          <time>0:00 / –:––</time>
+        </div>
+      </div>
+      <div class="note">From research to a next step</div>
+    </section>
+    <section id="setting" class="service">
+      <div class="description">
+        <h2>Appointment <br>setting.</h2>
+        <p>I ask what prompted the message and check whether a call would help. When we pick a time, I pass along the details so the prospect doesn’t have to start over.</p>
+        <div class="note">Pick a time to see the handoff</div>
+      </div>
+      <div class="booking ink">
+        <strong>Discovery call</strong>
+        <p>Tuesday · 20 minutes · Guatemala time</p>
+        <div class="times">
+          <button>10:00 am</button><button>1:30 pm</button><button>4:00 pm</button>
+        </div>
+        <div class="confirmation" hidden>
+          <b></b>
+          <p>Call notes for the closer</p>
+          <div>Launching a coaching program next month. Wants help following up with warm leads.</div>
+          <button>Pick another time</button>
+        </div>
+        <div class="zoom">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="13" height="12" rx="3"/><path d="m15 10 7-4v12l-7-4z"/></svg>
+          <div><b>Zoom call</b><br>5 min for introductions, 10 for goals and 5 for next steps.</div>
+        </div>
+      </div>
+    </section>
+    <section id="branding" class="service">
+      <div class="description">
+        <h2>Branding, marketing<br> &amp; web design.</h2>
+        <p>At Cahé Designs, I bring a brand’s voice to its logo, social campaigns and website. Here’s one café in two different moods.</p>
+        <div class="note">One latte, two moods</div>
+        <div class="choices" aria-label="Sample brand direction" role="group">
+          <button aria-pressed="true">Playful</button><button aria-pressed="false">Quiet</button>
+        </div>
+      </div>
+      <article class="post ink" aria-label="Instagram concept for Daybreak">
+        <a class="account" href="https://www.instagram.com/cahedesigns/">
+          <img class="avatar" src="assets/cahe-avatar.png" width="44" height="44" loading="lazy" alt="">
+          <b>cahedesigns</b><span>View profile ↗</span>
+        </a>
+        <div class="poster" aria-live="polite">
+          <strong>Daybreak</strong>
+          <img src="assets/latte.webp" alt="Hot latte with rosetta foam art" loading="lazy">
+          <span>Rise and froth.</span>
+        </div>
+        <div class="actions">
+          <button aria-label="Like concept" aria-pressed="false" class="like"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21 3.6 12.6C-2.3 5.9 6 .1 11 5l1 1 1-1c5-4.9 13.3.9 7.4 7.6Z"/></svg></button>
+          <a href="https://www.instagram.com/cahedesigns/" aria-label="Message Cahé Designs on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 16a9.7 9.7 0 1 0-4 4l6 2z"/></svg></a>
+          <a href="mailto:?subject=Daybreak%20by%20Cah%C3%A9%20Designs&amp;body=https%3A%2F%2Fwww.instagram.com%2Fcahedesigns%2F" aria-label="Share Cahé Designs by email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 3 20 0-8 19-3-11-9-8zm9 8 11-8"/></svg></a>
+          <button aria-label="Save concept on this device" class="save" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18l-7-5-7 5z"/></svg></button>
+        </div>
+        <p><b class="likes" aria-live="polite"></b><b>cahedesigns</b> Two ways to wake up. A café identity concept for Daybreak.</p>
+      </article>
+      <div class="socials">
+        <span class="brand-logo"><img src="assets/cahe.png" alt="Cahé Designs"></span>
+        <div><h3>Let’s work together.</h3>
+          <p>For branding, marketing or web design, email me at <a href="mailto:cahe.designs@gmail.com">cahe.designs@gmail.com</a> or send me a DM on Instagram.</p>
+        </div>
+        <div class="networks"><a href="https://www.behance.net/cahedesigns">Behance ↗</a>
+          <a href="https://www.instagram.com/cahedesigns/">Instagram ↗</a></div>
+      </div>
+    </section>
+    <section id="about">
+      <div class="hello">
+        <h2>About me.</h2>
+        <div class="greeter" aria-hidden="true">
+          <div class="peek-head">
+            <img src="assets/portrait.webp" alt="" loading="lazy">
+            <img src="assets/frames.svg" alt="" loading="lazy">
+          </div>
+          <svg viewBox="0 0 180 160">
+            <defs>
+              <path id="waving-hand" d="M60 112 66 67 M66 67 C57 66 54 57 54 49 Q54 44 58 47 L62 52 62 38 Q63 32 66 36 L69 49 74 39 Q78 34 79 40 L77 55 Q76 64 66 67Z"/>
+            </defs>
+            <g class="wave">
+              <use href="#waving-hand" stroke="white" stroke-width="8"/>
+              <use href="#waving-hand" fill="white"/>
+            </g>
+            <path d="M191 139 Q162 125 157 109 M166 121 Q92 174 60 112"/>
+          </svg>
+        </div>
+      </div>
+      <p class="bio">I’m Anika Lang, 19, from Guatemala City. I study Engineering Management and run Cahé Designs. I work in English and Spanish, and I’m looking for a part-time remote role helping customers or organizing the work behind a sale.</p>
+      <div class="cv">
+        <h3>Download my CV</h3>
+        <a download type="application/pdf" hreflang="en" href="cv/Anika-Lang-Support-VA-EN.pdf" data-es-href="cv/Anika-Lang-Atencion-Asistencia-ES.pdf">Customer support &amp; virtual assistance <span>PDF ↓</span></a>
+        <a download type="application/pdf" hreflang="en" href="cv/Anika-Lang-Sales-Setting-EN.pdf" data-es-href="cv/Anika-Lang-Ventas-Citas-ES.pdf">Sales &amp; appointment setting <span>PDF ↓</span></a>
+      </div>
+      <p>Drag things around or tap an item to hear its story.</p>
+      <div class="desk">
+        <button data-note="I keep my ideas in this planner. Some of them even get a deadline." aria-label="Navy planner"><img src="assets/planner.webp" alt="" loading="lazy" decoding="async"></button>
+        <button data-note="I like my coffee iced and my ice with a little coffee." aria-label="Iced coffee"><img src="assets/glass.webp" alt="" loading="lazy" decoding="async"></button>
+        <button data-note="My MacBook is Starlight. My tabs are a small galaxy." aria-label="Starlight MacBook"><img src="assets/mac.webp" alt="" loading="lazy" decoding="async"></button>
+        <button data-note="My Lumix makes a trip to the corner store look like a summer in 2008." aria-label="Lumix camera"><img src="assets/lumix.webp" alt="" loading="lazy" decoding="async"></button>
+        <button data-note="My brown JBLs let me hear the playlist and the gossip." aria-label="Brown JBL Soundgear"><img src="assets/jbl.webp" alt="" loading="lazy" decoding="async"></button>
+        <button data-note="Smells like I baked. I didn’t." aria-label="Cinnamon Spiced Vanilla candle"><img src="assets/candle.webp" alt="" loading="lazy" decoding="async"></button>
+        <button data-note="I love comfort. I also love my Birkenstocks staying on my feet. Thank you, back strap." aria-label="Tokyo Birkenstock"><img src="assets/tokyo.webp" alt="" loading="lazy" decoding="async"></button>
+        <button data-note="Somewhere in this Longchamp is the lip balm I just bought again." aria-label="Longchamp tote"><img src="assets/bag.webp" alt="" loading="lazy" decoding="async"></button>
+      </div>
+      <div class="desk-tools">
+        <output class="note">Eight little things to discover</output>
+        <div class="desk-actions"><button class="pause-desk" aria-pressed="false">Pause motion</button><button class="ink tidy">Tidy up</button></div>
+      </div>
+    </section>
+    <section id="training">
+      <div><h2>Qualifications.</h2>
+        <p>Spanish is my first language. I scored 103 on the TOEFL (C1 English).</p>
+        <p>I graduated as valedictorian in 2025. I’m now studying Engineering Management.</p>
+      </div>
+      <div class="plans">
+        <h3 id="plans-title">Certifications</h3>
+        <div class="course-group">
+          <h4>HubSpot Academy</h4>
+          <button aria-pressed="false" data-topic="How to attract customers by answering the questions they already have.">Inbound</button>
+          <button aria-pressed="false" data-topic="How to guide a sales call around the buyer’s goals and timeline.">Inbound Sales</button>
+          <button aria-pressed="false" data-topic="How to spot delays between a first conversation and a decision.">Frictionless Sales</button>
+        </div>
+        <div class="course-group">
+          <h4>Google Skillshop</h4>
+          <button aria-pressed="false" data-topic="How to match search ads to the words potential customers use.">Google Ads Search</button>
+          <button aria-pressed="false" data-topic="How to trace the steps visitors take before a purchase.">Google Analytics Certification</button>
+        </div>
+        <div class="course-group">
+          <h4>Alison</h4>
+          <button aria-pressed="false" data-topic="How to prioritize tickets and keep a clear record of each resolution.">Practical Zendesk for Customer Service</button>
+        </div>
+      </div>
+      <div class="gallery" role="group" aria-labelledby="plans-title">
+        <div class="rail-controls">
+          <span class="note">Pick a course</span>
+          <button class="pause-rail" aria-label="Pause gallery" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6v12M16 6v12"/></svg>
+          </button>
+        </div>
+        <div class="rail" aria-hidden="true"><div class="prints"></div></div>
+        <output class="course-detail" aria-live="polite"></output>
+      </div>
+    </section>
+    <section id="contact">
+      <h2>Let’s talk.</h2>
+      <p>Need someone to follow up with leads, close sales or keep your team organized?</p>
+      <div class="ink email">
+        <a href="mailto:anikaalang@gmail.com">anikaalang@gmail.com</a>
+        <button class="blue copy" aria-label="Copy email">Copy</button>
+      </div>
+      <div class="contact-links">
+        <a href="https://www.linkedin.com/in/anikalangalcahe/">LinkedIn ↗</a>
+        <a href="https://www.instagram.com/cahedesigns/">Cahé Designs ↗</a>
+      </div>
+      <div class="note">Guatemala City · UTC−6 · English &amp; Spanish</div>
+    </section>
+  </main>
+  <footer>
+    <a href="#home" class="name" aria-label="Anika Lang, back to top">Anika Lang</a>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+  <div role="status" class="status"></div>
+  <dialog aria-label="Copy email manually">
+    <form method="dialog">
+      <p>Copy my email manually</p>
+      <input aria-label="Email address" type="email" name="contact" autocomplete="off" readonly>
+      <button class="blue">Done</button>
+    </form>
+  </dialog>
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+    <symbol id="print-wire" viewBox="0 0 160 60">
+      <path d="M5 60 80 17 155 60" stroke="#50392b" stroke-width="1.4"/>
+      <path d="M75 10a5 5 0 1 1 8 4l-3 3v3" stroke="#775120" stroke-width="3"/>
+      <circle cx="80" cy="9" r="3.4" fill="#ecd09a" stroke="#805319"/>
+    </symbol>
+    <symbol id="print-0" viewBox="0 0 64 52">
+      <circle cx="29" cy="29" r="20"/><circle cx="29" cy="29" r="12"/><circle cx="29" cy="29" r="4"/>
+      <path d="M29 29 49 9m-7 7 1-7 8-7-1 7 8-1-8 7z"/>
+    </symbol>
+    <symbol id="print-1" viewBox="0 0 64 52">
+      <path d="M42 19Q42 5 24 5C6 5-3 21 13 31l-3 9 13-7h3M15 17h17m-17 6h8"/>
+      <path d="M43 19c19 0 22 18 10 23l3 7-12-5c-22 0-24-25-1-25zm-7 13 5 4 9-10"/>
+    </symbol>
+    <symbol id="print-2" viewBox="0 0 64 52">
+      <path d="M6 22 58 4 41 47 29 34 19 42l2-14zM21 28 58 4 29 34m-13 0-9 9m19-1-7 7"/>
+    </symbol>
+    <symbol id="print-3" viewBox="0 0 64 52">
+      <circle cx="27" cy="21" r="17"/><path d="M37 35 51 49l5-5-14-14M27 11q1 9 10 10-9 1-10 10-1-9-10-10 9-1 10-10z"/>
+    </symbol>
+    <symbol id="print-4" viewBox="0 0 64 52">
+      <path d="M6 46h52M12 46V31h8v15m8 0V24h8v22m8 0V17h8v29M9 21 25 12l7 4L51 4M42 4h10l-2 9"/>
+    </symbol>
+    <symbol id="print-5" viewBox="0 0 64 52">
+      <path d="M10 27C10-3 54-3 54 27M15 39C3 39 3 23 15 23h3v16zm34 0c12 0 12-16 0-16h-3v16zm2 0q0 8-15 8"/>
+      <rect x="26" y="44" width="10" height="6" rx="3"/><path d="M25 30q7 8 14 0"/>
+    </symbol>
+    <!-- Allow for display color shifts when separating the blue background from the lettering. -->
+    <filter id="cahe-ink" color-interpolation-filters="sRGB">
+      <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  1.45 0 0 -.36 0"/>
+    </filter>
+  </svg>
+</body>
+</html>
